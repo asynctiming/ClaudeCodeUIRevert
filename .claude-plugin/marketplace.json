@@ -1,0 +1,6 @@
+{
+  "name": "claude-code-ui-revert",
+  "owner": { "name": "AsyncTiming" },
+  "description": "Usage meters and a docked Context pane for Claude Code",
+  "plugins": [{ "name": "usage-meters", "source": "./" }]
+}

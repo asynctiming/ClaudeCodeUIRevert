@@ -1,0 +1,9 @@
+{
+  "name": "usage-meters",
+  "version": "0.1.0",
+  "description": "Brings back always-visible 5-hour and weekly usage meters, plus a docked Context breakdown pane",
+  "author": { "name": "AsyncTiming" },
+  "license": "MIT",
+  "homepage": "https://github.com/AsyncTiming/ClaudeCodeUIRevert",
+  "types": "./types/index.d.ts"
+}
